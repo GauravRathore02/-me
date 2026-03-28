@@ -1,0 +1,35 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "demo",
+      "password": "demo123"
+    }
+  ],
+  "metrics": [
+    {
+      "id": "gym",
+      "title": "Gym",
+      "value": "4 / 5 sessions",
+      "note": "Great consistency this week"
+    },
+    {
+      "id": "money",
+      "title": "Money",
+      "value": "$850 saved",
+      "note": "On track with monthly target"
+    },
+    {
+      "id": "routine",
+      "title": "Routine",
+      "value": "82% complete",
+      "note": "Morning routine is very stable"
+    },
+    {
+      "id": "business",
+      "title": "Business",
+      "value": "3 key tasks",
+      "note": "2 completed, 1 in progress"
+    }
+  ]
+}
